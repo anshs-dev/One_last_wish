@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09050B" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2309050B'/%3E%3Cpath d='M32 48C22 39 14 32 14 23.5c0-5 4-8.5 8.8-8.5 3.6 0 6.8 2 9.2 5.3C34.4 17 37.6 15 41.2 15 46 15 50 18.5 50 23.5 50 32 42 39 32 48z' fill='none' stroke='%23F6B6CC' stroke-width='3'/%3E%3Ccircle cx='32' cy='29' r='2.5' fill='%23F6E2B8'/%3E%3C/svg%3E" />
+    <title>Anshu — 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="is-locked">
+    <!-- Persistent full-viewport living canvas -->
+    <canvas id="stage" aria-hidden="true"></canvas>
+
+    <!-- Whisper-thin vertical progress hairline (right margin) -->
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <!-- Discreet floating music control (revealed gracefully after entrance) -->
+    <button
+      id="audio-toggle"
+      class="audio-toggle"
+      type="button"
+      aria-label="Toggle music playback"
+      aria-pressed="false"
+      title="A Thousand Years"
+    >
+      <span class="audio-bars" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <span class="audio-label" id="audio-label">Sound on</span>
+    </button>
+
+    <!-- Scene 1 — The Invitation (centered editorial reveal) -->
+    <section
+      id="scene-invitation"
+      class="scene-overlay invitation-overlay"
+      aria-label="Invitation"
+    >
+      <div class="invitation-inner">
+        <h1 class="invitation-question">
+          Are you ready for your trouble's creation..?
+        </h1>
+        <p class="invitation-sub">(Meeeee!)</p>
+        <button id="enter-btn" class="enter-btn" type="button">
+          <span class="enter-btn-glow" aria-hidden="true"></span>
+          <span class="enter-btn-label">Let the trouble begin ♡</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Scene 2 — Poetic line cradled inside the blooming garden -->
+    <section
+      id="scene-bloom-copy"
+      class="scene-overlay bloom-copy"
+      aria-label="Blooming garden message"
+    >
+      <p class="bloom-quote">
+        If I could make the entire world bloom for someone, I think you already know who it would be.
+      </p>
+    </section>
+
+    <!-- Accessible label for the calligraphic stardust name inside the heart hands -->
+    <span class="sr-only" id="heart-name-sr">
+      Two glowing hands forming a heart with the name Anshu written in light inside.
+    </span>
+
+    <!-- Scene 4 — The New Year Wish (positioned cleanly BELOW the hands & 'Anshu') -->
+    <section
+      id="scene-wish"
+      class="scene-overlay wish-overlay"
+      aria-label="New Year Wish"
+    >
+      <div class="wish-inner">
+        <h2 class="wish-headline" id="wish-line-1">
+          Happy New Year, Miss Adorable..!
+        </h2>
+        <p class="wish-body" id="wish-line-2">
+          I hope you get everything you wish for this year.
+        </p>
+        <p class="wish-punchline" id="wish-line-3">
+          Especially if I happen to be on that list ;)
+        </p>
+      </div>
+    </section>
+
+    <!-- Gentle floating scroll cue (fades once she nears the finale) -->
+    <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-text">Scroll slowly</span>
+      <span class="scroll-cue-line"></span>
+    </div>
+
+    <!-- Continuous scroll track driving Scenes 1 -> 4 (extensible for Phase 2!) -->
+    <main class="scroll-spacer" aria-hidden="true"></main>
+
+    <noscript>
+      <div class="noscript-card">
+        <p>Happy New Year, Miss Adorable..! Please enable JavaScript to experience this interactive film for Anshu.</p>
+      </div>
+    </noscript>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

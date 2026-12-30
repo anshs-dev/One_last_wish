@@ -1,0 +1,23 @@
+{
+  "count": 18535,
+  "stride": 6,
+  "format": "float32[x,y,z,rim,role,alpha]",
+  "bytes": 444848,
+  "bounds": {
+    "min": [
+      -4.097,
+      -3.033,
+      -2.329
+    ],
+    "max": [
+      4.139,
+      2.872,
+      1.831
+    ]
+  },
+  "heartCenter": [
+    0.0,
+    0.06,
+    0.12
+  ]
+}

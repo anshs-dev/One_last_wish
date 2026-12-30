@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.zip
+/*.mp3
+memory-sources/
+public/memories/character-references/
+.playwright-mcp/

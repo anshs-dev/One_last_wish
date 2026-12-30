@@ -1,0 +1,20 @@
+{
+  "name": "anshu-new-year-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A cinematic New Year 2027 romantic experience crafted for Anshika",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "gsap": "3.12.5",
+    "lenis": "1.1.18",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "6.0.7"
+  }
+}
