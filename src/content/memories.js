@@ -137,7 +137,7 @@ export const letter = [
   "And honestly words fall short when I try to describe how beautiful you are. It's not merely your appearance. There's something truly captivating about your personality as well. Your voice has its own charm, your smile is incredibly enchanting, and the way you carry yourself makes you even more admirable.",
   "When I am away from you, I miss your words, the angry ones, the loving ones, the cursing ones, the random ones and everything between. I miss every little conversation, every disagreement and every moment when your words turned my day into a happy day.",
   "I never thought my name was so much beautiful, so much soothing to my ears until I heard it from your mouth.",
-  "I just want to say, may God fulfill every wish of yours. And as I said last year, even if you may not able to bring a smile on your face or fulfill all your wishes, I will do, I will do my best till my heart beats. And will do everything to bring a smile on your face.",
+  "I just want to say, may God fulfill every wish of yours. And as I said last year, even if God may not be able to bring a smile on your face or fulfill all your wishes, I will do, I will do my best till my heart beats. And will do everything to bring a smile on your face.",
   "If you ever find yourself lost or uncertain about which path to choose, just look beside you. You will always find me standing right there, holding your hand, walking alongside with through every step of life.",
   "I will be your side today. I was yesterday and I will be there tomorrow and forever",
   "Yours forever"
